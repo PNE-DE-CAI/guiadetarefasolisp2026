@@ -1,0 +1,1 @@
+# guiadetarefasolisp2026
